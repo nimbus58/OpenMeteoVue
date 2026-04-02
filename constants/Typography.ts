@@ -1,24 +1,22 @@
 import {
-  Inter_400Regular,
-  Inter_500Medium,
-  Inter_600SemiBold,
-  Inter_700Bold,
-} from "@expo-google-fonts/inter";
+  Nunito_400Regular,
+  Nunito_600SemiBold,
+  Nunito_700Bold,
+  Nunito_800ExtraBold,
+} from "@expo-google-fonts/nunito";
 
-// Font map passed to useFonts() in _layout.tsx
 export const FontMap = {
-  Inter_400Regular,
-  Inter_500Medium,
-  Inter_600SemiBold,
-  Inter_700Bold,
+  Nunito_400Regular,
+  Nunito_600SemiBold,
+  Nunito_700Bold,
+  Nunito_800ExtraBold,
 };
 
-// Semantic aliases used in styles throughout the app
 export const Fonts = {
-  regular: "Inter_400Regular",
-  medium: "Inter_500Medium",
-  semiBold: "Inter_600SemiBold",
-  bold: "Inter_700Bold",
+  regular: "Nunito_400Regular",
+  semiBold: "Nunito_600SemiBold",
+  bold: "Nunito_700Bold",
+  extraBold: "Nunito_800ExtraBold",
 } as const;
 
 export type FontWeight = keyof typeof Fonts;

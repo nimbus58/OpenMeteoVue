@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1775120663684,
+  "generatedAt": 1775121804907,
   "entries": {
     "Index@app/index.tsx:5": {
       "element": {
@@ -29,6 +29,1090 @@
               "col": 20,
               "endCol": 28,
               "raw": "\"center\""
+            }
+          }
+        }
+      ]
+    },
+    "HourlyScreen@app/(tabs)/hourly.tsx:84": {
+      "element": {
+        "file": "app/(tabs)/hourly.tsx",
+        "line": 84
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/hourly.tsx",
+          "properties": {
+            "flexDirection": {
+              "line": 86,
+              "col": 27,
+              "endCol": 32,
+              "raw": "'row'"
+            },
+            "justifyContent": {
+              "line": 87,
+              "col": 28,
+              "endCol": 43,
+              "raw": "'space-between'"
+            },
+            "alignItems": {
+              "line": 88,
+              "col": 24,
+              "endCol": 32,
+              "raw": "'center'"
+            },
+            "paddingHorizontal": {
+              "line": 89,
+              "col": 31,
+              "endCol": 33,
+              "raw": "20"
+            }
+          }
+        }
+      ]
+    },
+    "HourlyScreen@app/(tabs)/hourly.tsx:92": {
+      "element": {
+        "file": "app/(tabs)/hourly.tsx",
+        "line": 92
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/hourly.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 94,
+              "col": 24,
+              "endCol": 26,
+              "raw": "26"
+            },
+            "textShadowColor": {
+              "line": 97,
+              "col": 31,
+              "endCol": 52,
+              "raw": "'rgba(0, 0, 0, 0.15)'"
+            },
+            "textShadowRadius": {
+              "line": 99,
+              "col": 32,
+              "endCol": 33,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "HourlyScreen@app/(tabs)/hourly.tsx:117": {
+      "element": {
+        "file": "app/(tabs)/hourly.tsx",
+        "line": 117
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/hourly.tsx",
+          "properties": {
+            "width": {
+              "line": 119,
+              "col": 30,
+              "endCol": 33,
+              "raw": "105"
+            }
+          }
+        }
+      ]
+    },
+    "HourlyScreen@app/(tabs)/hourly.tsx:122": {
+      "element": {
+        "file": "app/(tabs)/hourly.tsx",
+        "line": 122
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/hourly.tsx",
+          "properties": {
+            "alignItems": {
+              "line": 122,
+              "col": 41,
+              "endCol": 49,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 122,
+              "col": 56,
+              "endCol": 57,
+              "raw": "8"
+            }
+          }
+        }
+      ]
+    },
+    "HourlyScreen@app/(tabs)/hourly.tsx:123": {
+      "element": {
+        "file": "app/(tabs)/hourly.tsx",
+        "line": 123
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/hourly.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 127,
+              "col": 30,
+              "endCol": 32,
+              "raw": "14"
+            }
+          }
+        }
+      ]
+    },
+    "HourlyScreen@app/(tabs)/hourly.tsx:140": {
+      "element": {
+        "file": "app/(tabs)/hourly.tsx",
+        "line": 140
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/hourly.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 145,
+              "col": 30,
+              "endCol": 32,
+              "raw": "20"
+            }
+          }
+        }
+      ]
+    },
+    "HourlyScreen@app/(tabs)/hourly.tsx:152": {
+      "element": {
+        "file": "app/(tabs)/hourly.tsx",
+        "line": 152
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/hourly.tsx",
+          "properties": {
+            "flexDirection": {
+              "line": 154,
+              "col": 35,
+              "endCol": 40,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 155,
+              "col": 32,
+              "endCol": 40,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 156,
+              "col": 25,
+              "endCol": 26,
+              "raw": "3"
+            }
+          }
+        }
+      ]
+    },
+    "HourlyScreen@app/(tabs)/hourly.tsx:159": {
+      "element": {
+        "file": "app/(tabs)/hourly.tsx",
+        "line": 159
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/hourly.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 159,
+              "col": 43,
+              "endCol": 45,
+              "raw": "12"
+            }
+          }
+        }
+      ]
+    },
+    "HourlyScreen@app/(tabs)/hourly.tsx:160": {
+      "element": {
+        "file": "app/(tabs)/hourly.tsx",
+        "line": 160
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/hourly.tsx",
+          "properties": {
+            "color": {
+              "line": 162,
+              "col": 29,
+              "endCol": 55,
+              "raw": "'rgba(255, 255, 255, 0.8)'"
+            },
+            "fontSize": {
+              "line": 163,
+              "col": 32,
+              "endCol": 34,
+              "raw": "12"
+            }
+          }
+        }
+      ]
+    },
+    "MetricItem@app/(tabs)/index.tsx:35": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 35
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "width": {
+              "line": 37,
+              "col": 15,
+              "endCol": 20,
+              "raw": "'50%'"
+            },
+            "flexDirection": {
+              "line": 38,
+              "col": 23,
+              "endCol": 28,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 39,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 40,
+              "col": 13,
+              "endCol": 15,
+              "raw": "10"
+            },
+            "paddingVertical": {
+              "line": 41,
+              "col": 25,
+              "endCol": 26,
+              "raw": "8"
+            },
+            "paddingHorizontal": {
+              "line": 42,
+              "col": 27,
+              "endCol": 28,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "MetricItem@app/(tabs)/index.tsx:45": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 45
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 45,
+              "col": 31,
+              "endCol": 33,
+              "raw": "22"
+            }
+          }
+        }
+      ]
+    },
+    "MetricItem@app/(tabs)/index.tsx:46": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 46
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "flex": {
+              "line": 46,
+              "col": 27,
+              "endCol": 28,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "MetricItem@app/(tabs)/index.tsx:47": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 47
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "color": {
+              "line": 49,
+              "col": 19,
+              "endCol": 45,
+              "raw": "'rgba(255, 255, 255, 0.7)'"
+            },
+            "fontSize": {
+              "line": 50,
+              "col": 22,
+              "endCol": 24,
+              "raw": "11"
+            }
+          }
+        }
+      ]
+    },
+    "MetricItem@app/(tabs)/index.tsx:56": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 56
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 60,
+              "col": 22,
+              "endCol": 24,
+              "raw": "14"
+            }
+          }
+        }
+      ]
+    },
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:145": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 145
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "alignItems": {
+              "line": 145,
+              "col": 35,
+              "endCol": 45,
+              "raw": "'flex-end'"
+            }
+          }
+        }
+      ]
+    },
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:150": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 150
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "alignItems": {
+              "line": 150,
+              "col": 35,
+              "endCol": 43,
+              "raw": "'center'"
+            },
+            "marginTop": {
+              "line": 150,
+              "col": 56,
+              "endCol": 58,
+              "raw": "20"
+            }
+          }
+        }
+      ]
+    },
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:151": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 151
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 155,
+              "col": 24,
+              "endCol": 26,
+              "raw": "20"
+            },
+            "textAlign": {
+              "line": 157,
+              "col": 25,
+              "endCol": 33,
+              "raw": "'center'"
+            },
+            "textShadowColor": {
+              "line": 158,
+              "col": 31,
+              "endCol": 52,
+              "raw": "'rgba(0, 0, 0, 0.15)'"
+            },
+            "textShadowRadius": {
+              "line": 160,
+              "col": 32,
+              "endCol": 33,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:165": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 165
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "color": {
+              "line": 167,
+              "col": 21,
+              "endCol": 47,
+              "raw": "'rgba(255, 255, 255, 0.9)'"
+            },
+            "fontSize": {
+              "line": 168,
+              "col": 24,
+              "endCol": 26,
+              "raw": "16"
+            },
+            "marginTop": {
+              "line": 170,
+              "col": 25,
+              "endCol": 26,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:179": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 179
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "alignItems": {
+              "line": 179,
+              "col": 35,
+              "endCol": 43,
+              "raw": "'center'"
+            },
+            "marginTop": {
+              "line": 179,
+              "col": 56,
+              "endCol": 58,
+              "raw": "20"
+            }
+          }
+        }
+      ]
+    },
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:184": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 184
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "textAlign": {
+              "line": 187,
+              "col": 23,
+              "endCol": 31,
+              "raw": "'center'"
+            },
+            "fontSize": {
+              "line": 189,
+              "col": 22,
+              "endCol": 24,
+              "raw": "76"
+            },
+            "marginTop": {
+              "line": 191,
+              "col": 23,
+              "endCol": 24,
+              "raw": "4"
+            },
+            "textShadowColor": {
+              "line": 192,
+              "col": 29,
+              "endCol": 49,
+              "raw": "'rgba(0, 0, 0, 0.1)'"
+            },
+            "textShadowRadius": {
+              "line": 194,
+              "col": 30,
+              "endCol": 31,
+              "raw": "8"
+            }
+          }
+        }
+      ]
+    },
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:202": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 202
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "marginTop": {
+              "line": 202,
+              "col": 41,
+              "endCol": 43,
+              "raw": "20"
+            }
+          }
+        }
+      ]
+    },
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:203": {
+      "element": {
+        "file": "app/(tabs)/index.tsx",
+        "line": 203
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/index.tsx",
+          "properties": {
+            "flexDirection": {
+              "line": 203,
+              "col": 40,
+              "endCol": 45,
+              "raw": "'row'"
+            },
+            "flexWrap": {
+              "line": 203,
+              "col": 57,
+              "endCol": 63,
+              "raw": "'wrap'"
+            }
+          }
+        }
+      ]
+    },
+    "WeatherBackground@components/weather-background.tsx:10": {
+      "element": {
+        "file": "components/weather-background.tsx",
+        "line": 10
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/weather-background.tsx",
+          "properties": {
+            "flex": {
+              "line": 10,
+              "col": 25,
+              "endCol": 26,
+              "raw": "1"
+            }
+          }
+        }
+      ]
+    },
+    "WeatherBackground@components/weather-background.tsx:11": {
+      "element": {
+        "file": "components/weather-background.tsx",
+        "line": 11
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "FrostedCard@components/frosted-card.tsx:18": {
+      "element": {
+        "file": "components/frosted-card.tsx",
+        "line": 18
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/frosted-card.tsx",
+          "properties": {
+            "borderRadius": {
+              "line": 21,
+              "col": 24,
+              "endCol": 26,
+              "raw": "16"
+            },
+            "borderCurve": {
+              "line": 23,
+              "col": 23,
+              "endCol": 35,
+              "raw": "'continuous'"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "FrostedCard@components/frosted-card.tsx:29": {
+      "element": {
+        "file": "components/frosted-card.tsx",
+        "line": 29
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/frosted-card.tsx",
+          "properties": {
+            "backgroundColor": {
+              "line": 32,
+              "col": 29,
+              "endCol": 55,
+              "raw": "'rgba(255, 255, 255, 0.2)'"
+            }
+          }
+        }
+      ]
+    },
+    "WeatherIcon@components/weather-icon.tsx:52": {
+      "element": {
+        "file": "components/weather-icon.tsx",
+        "line": 52
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/weather-icon.tsx",
+          "properties": {
+            "textAlign": {
+              "line": 53,
+              "col": 43,
+              "endCol": 51,
+              "raw": "'center'"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "LanguageToggle@components/language-toggle.tsx:11": {
+      "element": {
+        "file": "components/language-toggle.tsx",
+        "line": 11
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/language-toggle.tsx",
+          "properties": {
+            "flexDirection": {
+              "line": 13,
+              "col": 23,
+              "endCol": 28,
+              "raw": "'row'"
+            },
+            "borderRadius": {
+              "line": 14,
+              "col": 22,
+              "endCol": 24,
+              "raw": "20"
+            },
+            "overflow": {
+              "line": 15,
+              "col": 18,
+              "endCol": 26,
+              "raw": "'hidden'"
+            },
+            "borderCurve": {
+              "line": 16,
+              "col": 21,
+              "endCol": 33,
+              "raw": "'continuous'"
+            },
+            "backgroundColor": {
+              "line": 17,
+              "col": 25,
+              "endCol": 52,
+              "raw": "'rgba(255, 255, 255, 0.25)'"
+            }
+          }
+        }
+      ]
+    },
+    "LanguageToggle@components/language-toggle.tsx:20": {
+      "element": {
+        "file": "components/language-toggle.tsx",
+        "line": 20
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/language-toggle.tsx",
+          "properties": {
+            "paddingHorizontal": {
+              "line": 23,
+              "col": 29,
+              "endCol": 31,
+              "raw": "14"
+            },
+            "paddingVertical": {
+              "line": 24,
+              "col": 27,
+              "endCol": 28,
+              "raw": "8"
+            },
+            "borderRadius": {
+              "line": 25,
+              "col": 24,
+              "endCol": 26,
+              "raw": "20"
+            },
+            "minWidth": {
+              "line": 28,
+              "col": 20,
+              "endCol": 22,
+              "raw": "44"
+            },
+            "minHeight": {
+              "line": 29,
+              "col": 21,
+              "endCol": 23,
+              "raw": "44"
+            },
+            "alignItems": {
+              "line": 30,
+              "col": 22,
+              "endCol": 30,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 31,
+              "col": 26,
+              "endCol": 34,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "LanguageToggle@components/language-toggle.tsx:34": {
+      "element": {
+        "file": "components/language-toggle.tsx",
+        "line": 34
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/language-toggle.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 38,
+              "col": 22,
+              "endCol": 24,
+              "raw": "13"
+            }
+          }
+        }
+      ]
+    },
+    "LanguageToggle@components/language-toggle.tsx:44": {
+      "element": {
+        "file": "components/language-toggle.tsx",
+        "line": 44
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/language-toggle.tsx",
+          "properties": {
+            "paddingHorizontal": {
+              "line": 47,
+              "col": 29,
+              "endCol": 31,
+              "raw": "14"
+            },
+            "paddingVertical": {
+              "line": 48,
+              "col": 27,
+              "endCol": 28,
+              "raw": "8"
+            },
+            "borderRadius": {
+              "line": 49,
+              "col": 24,
+              "endCol": 26,
+              "raw": "20"
+            },
+            "minWidth": {
+              "line": 52,
+              "col": 20,
+              "endCol": 22,
+              "raw": "44"
+            },
+            "minHeight": {
+              "line": 53,
+              "col": 21,
+              "endCol": 23,
+              "raw": "44"
+            },
+            "alignItems": {
+              "line": 54,
+              "col": 22,
+              "endCol": 30,
+              "raw": "'center'"
+            },
+            "justifyContent": {
+              "line": 55,
+              "col": 26,
+              "endCol": 34,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "LanguageToggle@components/language-toggle.tsx:58": {
+      "element": {
+        "file": "components/language-toggle.tsx",
+        "line": 58
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/language-toggle.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 62,
+              "col": 22,
+              "endCol": 24,
+              "raw": "13"
+            }
+          }
+        }
+      ]
+    },
+    "LoadingView@components/weather-states.tsx:7": {
+      "element": {
+        "file": "components/weather-states.tsx",
+        "line": 7
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/weather-states.tsx",
+          "properties": {
+            "flex": {
+              "line": 9,
+              "col": 14,
+              "endCol": 15,
+              "raw": "1"
+            },
+            "justifyContent": {
+              "line": 10,
+              "col": 24,
+              "endCol": 32,
+              "raw": "'center'"
+            },
+            "alignItems": {
+              "line": 11,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 12,
+              "col": 13,
+              "endCol": 15,
+              "raw": "16"
+            }
+          }
+        }
+      ]
+    },
+    "LoadingView@components/weather-states.tsx:16": {
+      "element": {
+        "file": "components/weather-states.tsx",
+        "line": 16
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/weather-states.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 20,
+              "col": 20,
+              "endCol": 22,
+              "raw": "16"
+            }
+          }
+        }
+      ]
+    },
+    "ErrorView@components/weather-states.tsx:39": {
+      "element": {
+        "file": "components/weather-states.tsx",
+        "line": 39
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/weather-states.tsx",
+          "properties": {
+            "flex": {
+              "line": 41,
+              "col": 14,
+              "endCol": 15,
+              "raw": "1"
+            },
+            "justifyContent": {
+              "line": 42,
+              "col": 24,
+              "endCol": 32,
+              "raw": "'center'"
+            },
+            "alignItems": {
+              "line": 43,
+              "col": 20,
+              "endCol": 28,
+              "raw": "'center'"
+            },
+            "padding": {
+              "line": 44,
+              "col": 17,
+              "endCol": 19,
+              "raw": "40"
+            },
+            "gap": {
+              "line": 45,
+              "col": 13,
+              "endCol": 15,
+              "raw": "16"
+            }
+          }
+        }
+      ]
+    },
+    "ErrorView@components/weather-states.tsx:48": {
+      "element": {
+        "file": "components/weather-states.tsx",
+        "line": 48
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/weather-states.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 48,
+              "col": 31,
+              "endCol": 33,
+              "raw": "48"
+            }
+          }
+        }
+      ]
+    },
+    "ErrorView@components/weather-states.tsx:49": {
+      "element": {
+        "file": "components/weather-states.tsx",
+        "line": 49
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/weather-states.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 54,
+              "col": 20,
+              "endCol": 22,
+              "raw": "16"
+            },
+            "textAlign": {
+              "line": 55,
+              "col": 21,
+              "endCol": 29,
+              "raw": "'center'"
+            }
+          }
+        }
+      ]
+    },
+    "ErrorView@components/weather-states.tsx:60": {
+      "element": {
+        "file": "components/weather-states.tsx",
+        "line": 60
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "ErrorView@components/weather-states.tsx:76": {
+      "element": {
+        "file": "components/weather-states.tsx",
+        "line": 76
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/weather-states.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 80,
+              "col": 22,
+              "endCol": 24,
+              "raw": "16"
             }
           }
         }
