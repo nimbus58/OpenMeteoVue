@@ -6,6 +6,8 @@ interface FrostedCardProps {
   style?: ViewStyle;
   intensity?: number;
   padding?: number;
+  /** "light" = white overlay (default), "dark" = darker overlay for better contrast */
+  tint?: 'light' | 'dark';
 }
 
 export function FrostedCard({
@@ -13,7 +15,13 @@ export function FrostedCard({
   style,
   intensity = 40,
   padding = 16,
+  tint = 'light',
 }: FrostedCardProps) {
+  const bgColor =
+    tint === 'dark'
+      ? 'rgba(0, 0, 0, 0.35)'
+      : 'rgba(255, 255, 255, 0.2)';
+
   return (
     <View
       style={[
@@ -25,11 +33,11 @@ export function FrostedCard({
         style,
       ]}
     >
-      <BlurView intensity={intensity} tint="light">
+      <BlurView intensity={intensity} tint={tint}>
         <View
           style={{
             padding,
-            backgroundColor: 'rgba(255, 255, 255, 0.2)',
+            backgroundColor: bgColor,
           }}
         >
           {children}

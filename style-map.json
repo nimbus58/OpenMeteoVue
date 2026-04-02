@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": 1775121804907,
+  "generatedAt": 1775122167886,
   "entries": {
     "Index@app/index.tsx:5": {
       "element": {
@@ -404,10 +404,10 @@
         }
       ]
     },
-    "CurrentWeatherScreen@app/(tabs)/index.tsx:145": {
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:147": {
       "element": {
         "file": "app/(tabs)/index.tsx",
-        "line": 145
+        "line": 147
       },
       "styles": [
         {
@@ -415,7 +415,7 @@
           "file": "app/(tabs)/index.tsx",
           "properties": {
             "alignItems": {
-              "line": 145,
+              "line": 147,
               "col": 35,
               "endCol": 45,
               "raw": "'flex-end'"
@@ -424,10 +424,10 @@
         }
       ]
     },
-    "CurrentWeatherScreen@app/(tabs)/index.tsx:150": {
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:152": {
       "element": {
         "file": "app/(tabs)/index.tsx",
-        "line": 150
+        "line": 152
       },
       "styles": [
         {
@@ -435,13 +435,13 @@
           "file": "app/(tabs)/index.tsx",
           "properties": {
             "alignItems": {
-              "line": 150,
+              "line": 152,
               "col": 35,
               "endCol": 43,
               "raw": "'center'"
             },
             "marginTop": {
-              "line": 150,
+              "line": 152,
               "col": 56,
               "endCol": 58,
               "raw": "20"
@@ -450,10 +450,10 @@
         }
       ]
     },
-    "CurrentWeatherScreen@app/(tabs)/index.tsx:151": {
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:153": {
       "element": {
         "file": "app/(tabs)/index.tsx",
-        "line": 151
+        "line": 153
       },
       "styles": [
         {
@@ -461,25 +461,25 @@
           "file": "app/(tabs)/index.tsx",
           "properties": {
             "fontSize": {
-              "line": 155,
+              "line": 157,
               "col": 24,
               "endCol": 26,
               "raw": "20"
             },
             "textAlign": {
-              "line": 157,
+              "line": 159,
               "col": 25,
               "endCol": 33,
               "raw": "'center'"
             },
             "textShadowColor": {
-              "line": 158,
+              "line": 160,
               "col": 31,
               "endCol": 52,
               "raw": "'rgba(0, 0, 0, 0.15)'"
             },
             "textShadowRadius": {
-              "line": 160,
+              "line": 162,
               "col": 32,
               "endCol": 33,
               "raw": "4"
@@ -488,10 +488,10 @@
         }
       ]
     },
-    "CurrentWeatherScreen@app/(tabs)/index.tsx:165": {
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:167": {
       "element": {
         "file": "app/(tabs)/index.tsx",
-        "line": 165
+        "line": 167
       },
       "styles": [
         {
@@ -499,19 +499,19 @@
           "file": "app/(tabs)/index.tsx",
           "properties": {
             "color": {
-              "line": 167,
+              "line": 169,
               "col": 21,
               "endCol": 47,
               "raw": "'rgba(255, 255, 255, 0.9)'"
             },
             "fontSize": {
-              "line": 168,
+              "line": 170,
               "col": 24,
               "endCol": 26,
               "raw": "16"
             },
             "marginTop": {
-              "line": 170,
+              "line": 172,
               "col": 25,
               "endCol": 26,
               "raw": "4"
@@ -520,10 +520,10 @@
         }
       ]
     },
-    "CurrentWeatherScreen@app/(tabs)/index.tsx:179": {
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:181": {
       "element": {
         "file": "app/(tabs)/index.tsx",
-        "line": 179
+        "line": 181
       },
       "styles": [
         {
@@ -531,13 +531,13 @@
           "file": "app/(tabs)/index.tsx",
           "properties": {
             "alignItems": {
-              "line": 179,
+              "line": 181,
               "col": 35,
               "endCol": 43,
               "raw": "'center'"
             },
             "marginTop": {
-              "line": 179,
+              "line": 181,
               "col": 56,
               "endCol": 58,
               "raw": "20"
@@ -546,10 +546,10 @@
         }
       ]
     },
-    "CurrentWeatherScreen@app/(tabs)/index.tsx:184": {
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:186": {
       "element": {
         "file": "app/(tabs)/index.tsx",
-        "line": 184
+        "line": 186
       },
       "styles": [
         {
@@ -557,31 +557,31 @@
           "file": "app/(tabs)/index.tsx",
           "properties": {
             "textAlign": {
-              "line": 187,
+              "line": 189,
               "col": 23,
               "endCol": 31,
               "raw": "'center'"
             },
             "fontSize": {
-              "line": 189,
+              "line": 191,
               "col": 22,
               "endCol": 24,
               "raw": "76"
             },
             "marginTop": {
-              "line": 191,
+              "line": 193,
               "col": 23,
               "endCol": 24,
               "raw": "4"
             },
             "textShadowColor": {
-              "line": 192,
+              "line": 194,
               "col": 29,
               "endCol": 49,
               "raw": "'rgba(0, 0, 0, 0.1)'"
             },
             "textShadowRadius": {
-              "line": 194,
+              "line": 196,
               "col": 30,
               "endCol": 31,
               "raw": "8"
@@ -590,10 +590,10 @@
         }
       ]
     },
-    "CurrentWeatherScreen@app/(tabs)/index.tsx:202": {
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:204": {
       "element": {
         "file": "app/(tabs)/index.tsx",
-        "line": 202
+        "line": 204
       },
       "styles": [
         {
@@ -601,7 +601,7 @@
           "file": "app/(tabs)/index.tsx",
           "properties": {
             "marginTop": {
-              "line": 202,
+              "line": 204,
               "col": 41,
               "endCol": 43,
               "raw": "20"
@@ -610,10 +610,10 @@
         }
       ]
     },
-    "CurrentWeatherScreen@app/(tabs)/index.tsx:203": {
+    "CurrentWeatherScreen@app/(tabs)/index.tsx:205": {
       "element": {
         "file": "app/(tabs)/index.tsx",
-        "line": 203
+        "line": 205
       },
       "styles": [
         {
@@ -621,13 +621,13 @@
           "file": "app/(tabs)/index.tsx",
           "properties": {
             "flexDirection": {
-              "line": 203,
+              "line": 205,
               "col": 40,
               "endCol": 45,
               "raw": "'row'"
             },
             "flexWrap": {
-              "line": 203,
+              "line": 205,
               "col": 57,
               "endCol": 63,
               "raw": "'wrap'"
@@ -636,10 +636,322 @@
         }
       ]
     },
-    "WeatherBackground@components/weather-background.tsx:10": {
+    "WeeklyScreen@app/(tabs)/weekly.tsx:94": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 94
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "flexDirection": {
+              "line": 96,
+              "col": 27,
+              "endCol": 32,
+              "raw": "'row'"
+            },
+            "justifyContent": {
+              "line": 97,
+              "col": 28,
+              "endCol": 43,
+              "raw": "'space-between'"
+            },
+            "alignItems": {
+              "line": 98,
+              "col": 24,
+              "endCol": 32,
+              "raw": "'center'"
+            },
+            "paddingHorizontal": {
+              "line": 99,
+              "col": 31,
+              "endCol": 32,
+              "raw": "4"
+            },
+            "marginBottom": {
+              "line": 100,
+              "col": 26,
+              "endCol": 27,
+              "raw": "6"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:103": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 103
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 105,
+              "col": 24,
+              "endCol": 26,
+              "raw": "26"
+            },
+            "textShadowColor": {
+              "line": 108,
+              "col": 31,
+              "endCol": 52,
+              "raw": "'rgba(0, 0, 0, 0.15)'"
+            },
+            "textShadowRadius": {
+              "line": 110,
+              "col": 32,
+              "endCol": 33,
+              "raw": "4"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:129": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 129
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "flexDirection": {
+              "line": 131,
+              "col": 33,
+              "endCol": 38,
+              "raw": "'row'"
+            },
+            "alignItems": {
+              "line": 132,
+              "col": 30,
+              "endCol": 38,
+              "raw": "'center'"
+            },
+            "gap": {
+              "line": 133,
+              "col": 23,
+              "endCol": 25,
+              "raw": "12"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:137": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 137
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "width": {
+              "line": 137,
+              "col": 38,
+              "endCol": 40,
+              "raw": "52"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:138": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 138
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 142,
+              "col": 32,
+              "endCol": 34,
+              "raw": "15"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:148": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 148
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "color": {
+              "line": 150,
+              "col": 31,
+              "endCol": 57,
+              "raw": "'rgba(255, 255, 255, 0.7)'"
+            },
+            "fontSize": {
+              "line": 152,
+              "col": 34,
+              "endCol": 36,
+              "raw": "10"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:168": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 168
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "flex": {
+              "line": 168,
+              "col": 37,
+              "endCol": 38,
+              "raw": "1"
+            },
+            "gap": {
+              "line": 168,
+              "col": 45,
+              "endCol": 46,
+              "raw": "2"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:169": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 169
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 173,
+              "col": 32,
+              "endCol": 34,
+              "raw": "13"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:179": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 179
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "color": {
+              "line": 181,
+              "col": 29,
+              "endCol": 55,
+              "raw": "'rgba(255, 255, 255, 0.7)'"
+            },
+            "fontSize": {
+              "line": 183,
+              "col": 32,
+              "endCol": 34,
+              "raw": "11"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:191": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 191
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "alignItems": {
+              "line": 191,
+              "col": 43,
+              "endCol": 53,
+              "raw": "'flex-end'"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:192": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 192
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "fontSize": {
+              "line": 197,
+              "col": 32,
+              "endCol": 34,
+              "raw": "14"
+            }
+          }
+        }
+      ]
+    },
+    "WeeklyScreen@app/(tabs)/weekly.tsx:203": {
+      "element": {
+        "file": "app/(tabs)/weekly.tsx",
+        "line": 203
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "app/(tabs)/weekly.tsx",
+          "properties": {
+            "color": {
+              "line": 206,
+              "col": 29,
+              "endCol": 56,
+              "raw": "'rgba(255, 255, 255, 0.75)'"
+            },
+            "fontSize": {
+              "line": 208,
+              "col": 32,
+              "endCol": 34,
+              "raw": "12"
+            }
+          }
+        }
+      ]
+    },
+    "WeatherBackground@components/weather-background.tsx:15": {
       "element": {
         "file": "components/weather-background.tsx",
-        "line": 10
+        "line": 15
       },
       "styles": [
         {
@@ -647,7 +959,7 @@
           "file": "components/weather-background.tsx",
           "properties": {
             "flex": {
-              "line": 10,
+              "line": 15,
               "col": 25,
               "endCol": 26,
               "raw": "1"
@@ -656,10 +968,10 @@
         }
       ]
     },
-    "WeatherBackground@components/weather-background.tsx:11": {
+    "WeatherBackground@components/weather-background.tsx:16": {
       "element": {
         "file": "components/weather-background.tsx",
-        "line": 11
+        "line": 16
       },
       "styles": [
         {
@@ -668,10 +980,22 @@
         }
       ]
     },
-    "FrostedCard@components/frosted-card.tsx:18": {
+    "WeatherBackground@components/weather-background.tsx:22": {
+      "element": {
+        "file": "components/weather-background.tsx",
+        "line": 22
+      },
+      "styles": [
+        {
+          "origin": "dynamic",
+          "resolvable": false
+        }
+      ]
+    },
+    "FrostedCard@components/frosted-card.tsx:26": {
       "element": {
         "file": "components/frosted-card.tsx",
-        "line": 18
+        "line": 26
       },
       "styles": [
         {
@@ -679,60 +1003,16 @@
           "file": "components/frosted-card.tsx",
           "properties": {
             "borderRadius": {
-              "line": 21,
+              "line": 29,
               "col": 24,
               "endCol": 26,
               "raw": "16"
             },
             "borderCurve": {
-              "line": 23,
+              "line": 31,
               "col": 23,
               "endCol": 35,
               "raw": "'continuous'"
-            }
-          }
-        },
-        {
-          "origin": "dynamic",
-          "resolvable": false
-        }
-      ]
-    },
-    "FrostedCard@components/frosted-card.tsx:29": {
-      "element": {
-        "file": "components/frosted-card.tsx",
-        "line": 29
-      },
-      "styles": [
-        {
-          "origin": "inline",
-          "file": "components/frosted-card.tsx",
-          "properties": {
-            "backgroundColor": {
-              "line": 32,
-              "col": 29,
-              "endCol": 55,
-              "raw": "'rgba(255, 255, 255, 0.2)'"
-            }
-          }
-        }
-      ]
-    },
-    "WeatherIcon@components/weather-icon.tsx:52": {
-      "element": {
-        "file": "components/weather-icon.tsx",
-        "line": 52
-      },
-      "styles": [
-        {
-          "origin": "inline",
-          "file": "components/weather-icon.tsx",
-          "properties": {
-            "textAlign": {
-              "line": 53,
-              "col": 43,
-              "endCol": 51,
-              "raw": "'center'"
             }
           }
         },
@@ -935,6 +1215,30 @@
               "raw": "13"
             }
           }
+        }
+      ]
+    },
+    "WeatherIcon@components/weather-icon.tsx:52": {
+      "element": {
+        "file": "components/weather-icon.tsx",
+        "line": 52
+      },
+      "styles": [
+        {
+          "origin": "inline",
+          "file": "components/weather-icon.tsx",
+          "properties": {
+            "textAlign": {
+              "line": 53,
+              "col": 43,
+              "endCol": 51,
+              "raw": "'center'"
+            }
+          }
+        },
+        {
+          "origin": "dynamic",
+          "resolvable": false
         }
       ]
     },

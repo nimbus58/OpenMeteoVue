@@ -92,10 +92,12 @@ export default function CurrentWeatherScreen() {
     fetchWeatherData();
   }, [fetchWeatherData]);
 
+  const darkOverlay = 'rgba(0, 0, 0, 0.35)';
+
   // Loading state (no cached data)
   if (isLoading && !currentWeather) {
     return (
-      <WeatherBackground>
+      <WeatherBackground overlayColor={darkOverlay}>
         <LoadingView message={t.loading} />
       </WeatherBackground>
     );
@@ -104,7 +106,7 @@ export default function CurrentWeatherScreen() {
   // Error state (no cached data)
   if (error && !currentWeather) {
     return (
-      <WeatherBackground>
+      <WeatherBackground overlayColor={darkOverlay}>
         <ErrorView
           message={error}
           retryLabel={t.retry}
@@ -117,14 +119,14 @@ export default function CurrentWeatherScreen() {
   // Still waiting for first data
   if (!currentWeather) {
     return (
-      <WeatherBackground>
+      <WeatherBackground overlayColor={darkOverlay}>
         <LoadingView message={t.loading} />
       </WeatherBackground>
     );
   }
 
   return (
-    <WeatherBackground>
+    <WeatherBackground overlayColor={darkOverlay}>
       <ScrollView
         contentContainerStyle={{
           paddingTop: insets.top + 12,
@@ -199,7 +201,7 @@ export default function CurrentWeatherScreen() {
         </Text>
 
         {/* Metrics Card */}
-        <FrostedCard style={{ marginTop: 20 }}>
+        <FrostedCard style={{ marginTop: 20 }} tint="dark">
           <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
             <MetricItem
               icon={'\uD83C\uDF21\uFE0F'}
