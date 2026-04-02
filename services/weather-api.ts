@@ -24,6 +24,8 @@ const DAILY_VARS = [
   'temperature_2m_min',
   'precipitation_sum',
   'weather_code',
+  'sunrise',
+  'sunset',
 ].join(',');
 
 export interface CurrentWeather {
@@ -45,6 +47,7 @@ export interface HourlyForecastItem {
   precipitationProbability: number;
   weatherCode: number;
   windSpeed: number;
+  isNight: boolean;
 }
 
 export interface DailyForecastItem {
@@ -53,6 +56,8 @@ export interface DailyForecastItem {
   minTemp: number;
   precipitationSum: number;
   weatherCode: number;
+  sunrise: string;
+  sunset: string;
 }
 
 export interface WeatherData {
@@ -117,32 +122,53 @@ function transformWeatherData(data: Record<string, any>): WeatherData {
     time: data.current?.time ?? new Date().toISOString(),
   };
 
-  // Build hourly forecast starting from current hour, up to 48 entries
-  const hourlyForecast: HourlyForecastItem[] = [];
-  if (data.hourly?.time) {
-    const startIdx = currentHourIndex;
-    const endIdx = Math.min(startIdx + 48, data.hourly.time.length);
-    for (let i = startIdx; i < endIdx; i++) {
-      hourlyForecast.push({
-        time: data.hourly.time[i],
-        temperature: data.hourly.temperature_2m?.[i] ?? 0,
-        precipitationProbability: data.hourly.precipitation_probability?.[i] ?? 0,
-        weatherCode: data.hourly.weather_code?.[i] ?? 0,
-        windSpeed: data.hourly.wind_speed_10m?.[i] ?? 0,
-      });
-    }
-  }
-
-  // Build daily forecast
+  // Build daily forecast first so we can reference sunrise/sunset for hourly
   const dailyForecast: DailyForecastItem[] = [];
+  const sunriseTimes: Date[] = [];
+  const sunsetTimes: Date[] = [];
   if (data.daily?.time) {
     for (let i = 0; i < data.daily.time.length; i++) {
+      const sr = data.daily.sunrise?.[i] ?? '';
+      const ss = data.daily.sunset?.[i] ?? '';
       dailyForecast.push({
         date: data.daily.time[i],
         maxTemp: data.daily.temperature_2m_max?.[i] ?? 0,
         minTemp: data.daily.temperature_2m_min?.[i] ?? 0,
         precipitationSum: data.daily.precipitation_sum?.[i] ?? 0,
         weatherCode: data.daily.weather_code?.[i] ?? 0,
+        sunrise: sr,
+        sunset: ss,
+      });
+      sunriseTimes.push(new Date(sr));
+      sunsetTimes.push(new Date(ss));
+    }
+  }
+
+  // Build hourly forecast starting from current hour, up to 48 entries
+  const dailyDates: string[] = data.daily?.time ?? [];
+  const hourlyForecast: HourlyForecastItem[] = [];
+  if (data.hourly?.time) {
+    const startIdx = currentHourIndex;
+    const endIdx = Math.min(startIdx + 48, data.hourly.time.length);
+    for (let i = startIdx; i < endIdx; i++) {
+      const hTime = data.hourly.time[i] as string;
+      const hDate = new Date(hTime);
+      const hDateStr = hTime.substring(0, 10); // "YYYY-MM-DD"
+
+      // Find the matching day for sunrise/sunset lookup
+      let night = false;
+      const dayIdx = dailyDates.indexOf(hDateStr);
+      if (dayIdx !== -1) {
+        night = hDate < sunriseTimes[dayIdx] || hDate >= sunsetTimes[dayIdx];
+      }
+
+      hourlyForecast.push({
+        time: hTime,
+        temperature: data.hourly.temperature_2m?.[i] ?? 0,
+        precipitationProbability: data.hourly.precipitation_probability?.[i] ?? 0,
+        weatherCode: data.hourly.weather_code?.[i] ?? 0,
+        windSpeed: data.hourly.wind_speed_10m?.[i] ?? 0,
+        isNight: night,
       });
     }
   }

@@ -7,21 +7,24 @@ import Animated, {
   withTiming,
   Easing,
 } from 'react-native-reanimated';
-import { weatherCodes } from '@/constants/weather-codes';
+import { getWeatherIcon } from '@/constants/weather-codes';
 
 interface WeatherIconProps {
   code: number;
   size?: number;
   animated?: boolean;
+  /** When true, uses a night-appropriate icon variant */
+  isNight?: boolean;
 }
 
 export function WeatherIcon({
   code,
   size = 64,
   animated = true,
+  isNight = false,
 }: WeatherIconProps) {
   const translateY = useSharedValue(0);
-  const info = weatherCodes[code] ?? weatherCodes[0];
+  const icon = getWeatherIcon(code, isNight);
 
   useEffect(() => {
     if (animated) {
@@ -52,7 +55,7 @@ export function WeatherIcon({
     <Animated.Text
       style={[{ fontSize: size, textAlign: 'center' }, animatedStyle]}
     >
-      {info.icon}
+      {icon}
     </Animated.Text>
   );
 }

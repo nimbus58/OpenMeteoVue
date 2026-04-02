@@ -138,6 +138,7 @@ export default function HourlyScreen() {
                   code={item.weatherCode}
                   size={34}
                   animated={false}
+                  isNight={item.isNight}
                 />
 
                 <Text
