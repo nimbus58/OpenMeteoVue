@@ -43,9 +43,11 @@ export default function WeeklyScreen() {
     fetchWeatherData();
   }, [fetchWeatherData]);
 
+  const darkOverlay = 'rgba(0, 0, 0, 0.35)';
+
   if (isLoading && dailyForecast.length === 0) {
     return (
-      <WeatherBackground>
+      <WeatherBackground overlayColor={darkOverlay}>
         <LoadingView message={t.loading} />
       </WeatherBackground>
     );
@@ -53,7 +55,7 @@ export default function WeeklyScreen() {
 
   if (error && dailyForecast.length === 0) {
     return (
-      <WeatherBackground>
+      <WeatherBackground overlayColor={darkOverlay}>
         <ErrorView
           message={error}
           retryLabel={t.retry}
@@ -65,14 +67,14 @@ export default function WeeklyScreen() {
 
   if (dailyForecast.length === 0) {
     return (
-      <WeatherBackground>
+      <WeatherBackground overlayColor={darkOverlay}>
         <LoadingView message={t.loading} />
       </WeatherBackground>
     );
   }
 
   return (
-    <WeatherBackground>
+    <WeatherBackground overlayColor={darkOverlay}>
       <ScrollView
         contentContainerStyle={{
           paddingTop: insets.top + 12,
@@ -125,7 +127,7 @@ export default function WeeklyScreen() {
           );
 
           return (
-            <FrostedCard key={day.date} padding={14}>
+            <FrostedCard key={day.date} padding={14} tint="dark">
               <View
                 style={{
                   flexDirection: 'row',

@@ -34,9 +34,11 @@ export default function HourlyScreen() {
     fetchWeatherData();
   }, [fetchWeatherData]);
 
+  const darkOverlay = 'rgba(0, 0, 0, 0.35)';
+
   if (isLoading && hourlyForecast.length === 0) {
     return (
-      <WeatherBackground>
+      <WeatherBackground overlayColor={darkOverlay}>
         <LoadingView message={t.loading} />
       </WeatherBackground>
     );
@@ -44,7 +46,7 @@ export default function HourlyScreen() {
 
   if (error && hourlyForecast.length === 0) {
     return (
-      <WeatherBackground>
+      <WeatherBackground overlayColor={darkOverlay}>
         <ErrorView
           message={error}
           retryLabel={t.retry}
@@ -56,14 +58,14 @@ export default function HourlyScreen() {
 
   if (hourlyForecast.length === 0) {
     return (
-      <WeatherBackground>
+      <WeatherBackground overlayColor={darkOverlay}>
         <LoadingView message={t.loading} />
       </WeatherBackground>
     );
   }
 
   return (
-    <WeatherBackground>
+    <WeatherBackground overlayColor={darkOverlay}>
       <ScrollView
         contentContainerStyle={{
           paddingTop: insets.top + 12,
@@ -118,6 +120,7 @@ export default function HourlyScreen() {
               key={item.time}
               style={{ width: 105 }}
               padding={14}
+              tint="dark"
             >
               <View style={{ alignItems: 'center', gap: 8 }}>
                 <Text
